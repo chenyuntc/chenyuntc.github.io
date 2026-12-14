@@ -1,412 +1,151 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Raquel Urtasun | Yun Chen</title>
-    <link>https://tmux.top/authors/raquel-urtasun/</link>
-      <atom:link href="https://tmux.top/authors/raquel-urtasun/index.xml" rel="self" type="application/rss+xml" />
-    <description>Raquel Urtasun</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 01 Oct 2024 00:00:00 +0000</lastBuildDate>
-    <image>
-      <url>https://tmux.top/media/icon_hu9443299162589431023.png</url>
-      <title>Raquel Urtasun</title>
-      <link>https://tmux.top/authors/raquel-urtasun/</link>
-    </image>
-    
-    <item>
-      <title>G3R: Gradient Guided Generalizable Reconstruction</title>
-      <link>https://tmux.top/publication/g3r/</link>
-      <pubDate>Tue, 01 Oct 2024 00:00:00 +0000</pubDate>
-      <guid>https://tmux.top/publication/g3r/</guid>
-      <description>&lt;meta http-equiv=&#34;refresh&#34; content=&#34;0;URL=&#39;https://waabi.ai/g3r/&#39;&#34; /&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>Real-Time Neural Rasterization for Large Scenes</title>
-      <link>https://tmux.top/publication/neuras/</link>
-      <pubDate>Sun, 01 Oct 2023 00:00:00 +0000</pubDate>
-      <guid>https://tmux.top/publication/neuras/</guid>
-      <description>&lt;meta http-equiv=&#34;refresh&#34; content=&#34;0;URL=&#39;https://waabi.ai/neuras/&#39;&#34; /&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>UniSim: A Neural Closed-Loop Sensor Simulator</title>
-      <link>https://tmux.top/publication/unisim/</link>
-      <pubDate>Thu, 01 Jun 2023 00:00:00 +0000</pubDate>
-      <guid>https://tmux.top/publication/unisim/</guid>
-      <description>&lt;meta http-equiv=&#34;refresh&#34; content=&#34;0;URL=&#39;https://waabi.ai/unisim/&#39;&#34; /&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>GeoSim: Realistic Video Simulation via Geometry-Aware Composition for Self-Driving</title>
-      <link>https://tmux.top/publication/geosim/</link>
-      <pubDate>Tue, 01 Jun 2021 00:00:00 +0000</pubDate>
-      <guid>https://tmux.top/publication/geosim/</guid>
-      <description>&lt;p style=&#34;color:red;&#34;&gt; &lt;b&gt; GeoSim is nominated as a best paper candidate in CVPR &lt;/b&gt;&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Raquel Urtasun | Yun Chen</title><link>https://tmux.top/authors/raquel-urtasun/</link><atom:link href="https://tmux.top/authors/raquel-urtasun/index.xml" rel="self" type="application/rss+xml"/><description>Raquel Urtasun</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 01 Jun 2026 00:00:00 +0000</lastBuildDate><image><url>https://tmux.top/media/sharing.jpg</url><title>Raquel Urtasun</title><link>https://tmux.top/authors/raquel-urtasun/</link></image><item><title>SaLF: Sparse Local Fields for Multi-Sensor Rendering in Real-Time</title><link>https://tmux.top/publication/salf/</link><pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate><guid>https://tmux.top/publication/salf/</guid><description/></item><item><title>Flux4D: Flow-based Unsupervised 4D Reconstruction</title><link>https://tmux.top/publication/flux4d/</link><pubDate>Tue, 02 Dec 2025 00:00:00 +0000</pubDate><guid>https://tmux.top/publication/flux4d/</guid><description/></item><item><title>G3R: Gradient Guided Generalizable Reconstruction</title><link>https://tmux.top/publication/g3r/</link><pubDate>Tue, 01 Oct 2024 00:00:00 +0000</pubDate><guid>https://tmux.top/publication/g3r/</guid><description>&lt;meta http-equiv="refresh" content="0;URL='https://waabi.ai/g3r/'" /></description></item><item><title>Real-Time Neural Rasterization for Large Scenes</title><link>https://tmux.top/publication/neuras/</link><pubDate>Sun, 01 Oct 2023 00:00:00 +0000</pubDate><guid>https://tmux.top/publication/neuras/</guid><description>&lt;meta http-equiv="refresh" content="0;URL='https://waabi.ai/neuras/'" /></description></item><item><title>UniSim: A Neural Closed-Loop Sensor Simulator</title><link>https://tmux.top/publication/unisim/</link><pubDate>Thu, 01 Jun 2023 00:00:00 +0000</pubDate><guid>https://tmux.top/publication/unisim/</guid><description>&lt;meta http-equiv="refresh" content="0;URL='https://waabi.ai/unisim/'" /></description></item><item><title>GeoSim: Realistic Video Simulation via Geometry-Aware Composition for Self-Driving</title><link>https://tmux.top/publication/geosim/</link><pubDate>Tue, 01 Jun 2021 00:00:00 +0000</pubDate><guid>https://tmux.top/publication/geosim/</guid><description>&lt;p style="color:red;"> &lt;b> GeoSim is nominated as a best paper candidate in CVPR &lt;/b>&lt;/p>
 ### Overview Video
-&lt;p&gt;&lt;a href=&#34;https://youtu.be/_VLXc_VN0fE&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Youtube&lt;/a&gt; or &lt;a href=&#34;https://www.bilibili.com/video/BV1154y137jC/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bilibili&lt;/a&gt;. You may also download it using this &lt;a href=&#34;https://f005.backblazeb2.com/file/do-space-public/public/geosim/video-5min.mp4&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;link&lt;/a&gt;
-
-
-    
-    &lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
-      &lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; allowfullscreen=&#34;allowfullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/_VLXc_VN0fE?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;
-      &gt;&lt;/iframe&gt;
-    &lt;/div&gt;
-&lt;/p&gt;
-&lt;h3 id=&#34;abstract&#34;&gt;Abstract&lt;/h3&gt;
-&lt;p&gt;We present GeoSim, a geometry-guided simulation procedure to insert dynamic objects into videos with greater realism. It helps enable scalable sensor simulation for training and testing autonomy systems, as well as applications like AR, VR, and video editing.
-We first create 3D assets from real-world data and then use the proposed simulation pipeline to realistically composite 3D assets into existing camera imagery.&lt;/p&gt;
-&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;alternative text for search engines&#34;
-           src=&#34;https://tmux.top/publication/geosim/featured.gif&#34;
-           loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/p&gt;
-&lt;h3 id=&#34;3d-asset-reconstruction&#34;&gt;3D asset reconstruction&lt;/h3&gt;
-&lt;p&gt;We propose a self-supervision model to automatically build vehicle asset bank from the wild without 3D groundtruth.&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;Multi-sensor feature is extracted from camera and LiDAR.&lt;/li&gt;
-&lt;li&gt;Per-vertex deformation is applied on a learnable mean-shape to predict shape.&lt;/li&gt;
-&lt;li&gt;Silhouette is differentiably rendered from the predicted mesh and compared with the labels. LiDAR consisteny is also applied&lt;/li&gt;
-&lt;/ol&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  id=&#34;figure-self-supervised-mesh-reconstruction&#34;&gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Self-supervised mesh reconstruction&#34; srcset=&#34;
-               /publication/geosim/imgs/meshnet_hu14726990325513313621.webp 400w,
-               /publication/geosim/imgs/meshnet_hu7824858682263507312.webp 760w,
-               /publication/geosim/imgs/meshnet_hu9205196568582146239.webp 1200w&#34;
-               src=&#34;https://tmux.top/publication/geosim/imgs/meshnet_hu14726990325513313621.webp&#34;
-               width=&#34;760&#34;
-               height=&#34;259&#34;
-               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;figcaption&gt;
-      Self-supervised mesh reconstruction
-    &lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;Using the reconstructed 3D mesh, we can perform novel view warping of the source image to new target poses.&lt;/p&gt;
-&lt;p&gt;We build a large and diverse asset bank for simulation with over 8 000 unique vehicles.&lt;/p&gt;
-&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Asset 1&#34;
-           src=&#34;https://tmux.top/publication/geosim/imgs/1.gif&#34;
-           loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Asset 2&#34;
-           src=&#34;https://tmux.top/publication/geosim/imgs/2.gif&#34;
-           loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Asset 3&#34;
-           src=&#34;https://tmux.top/publication/geosim/imgs/0.gif&#34;
-           loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/p&gt;
-&lt;!-- ![Asset 4](imgs/4.gif) --&gt;
-&lt;h3 id=&#34;simulation-pipeline&#34;&gt;Simulation Pipeline&lt;/h3&gt;
-&lt;p&gt;GeoSim leverages the asset library to insert actors and simulate new images.&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;Step 1: &lt;strong&gt;Scenario Generation&lt;/strong&gt;
-We first automatically generate a plausible placement and trajectory that complies with the existing traffic.  An asset with a similar viewpoint is selected for rendering.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  id=&#34;figure-automatic-scenario-generation&#34;&gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Automatic scenario generation&#34; srcset=&#34;
-               /publication/geosim/imgs/scengen_hu17228559523395806439.webp 400w,
-               /publication/geosim/imgs/scengen_hu7593826461448922121.webp 760w,
-               /publication/geosim/imgs/scengen_hu17505261919300152006.webp 1200w&#34;
-               src=&#34;https://tmux.top/publication/geosim/imgs/scengen_hu17228559523395806439.webp&#34;
-               width=&#34;760&#34;
-               height=&#34;302&#34;
-               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;figcaption&gt;
-      Automatic scenario generation
-    &lt;/figcaption&gt;&lt;/figure&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Step 2: &lt;strong&gt;Occlussion-aware rendering&lt;/strong&gt;
+&lt;p>&lt;a href="https://youtu.be/_VLXc_VN0fE" target="_blank" rel="noopener">Youtube&lt;/a> or &lt;a href="https://www.bilibili.com/video/BV1154y137jC/" target="_blank" rel="noopener">Bilibili&lt;/a>. You may also download it using this &lt;a href="https://f005.backblazeb2.com/file/do-space-public/public/geosim/video-5min.mp4" target="_blank" rel="noopener">link&lt;/a>
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+&lt;iframe src="https://www.youtube.com/embed/_VLXc_VN0fE" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video">&lt;/iframe>
+&lt;/div>
+&lt;/p>
+&lt;h3 id="abstract">Abstract&lt;/h3>
+&lt;p>We present GeoSim, a geometry-guided simulation procedure to insert dynamic objects into videos with greater realism. It helps enable scalable sensor simulation for training and testing autonomy systems, as well as applications like AR, VR, and video editing.
+We first create 3D assets from real-world data and then use the proposed simulation pipeline to realistically composite 3D assets into existing camera imagery.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="alternative text for search engines"
+src="https://tmux.top/publication/geosim/featured.gif"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;h3 id="3d-asset-reconstruction">3D asset reconstruction&lt;/h3>
+&lt;p>We propose a self-supervision model to automatically build vehicle asset bank from the wild without 3D groundtruth.&lt;/p>
+&lt;ol>
+&lt;li>Multi-sensor feature is extracted from camera and LiDAR.&lt;/li>
+&lt;li>Per-vertex deformation is applied on a learnable mean-shape to predict shape.&lt;/li>
+&lt;li>Silhouette is differentiably rendered from the predicted mesh and compared with the labels. LiDAR consisteny is also applied&lt;/li>
+&lt;/ol>
+&lt;figure id="figure-self-supervised-mesh-reconstruction">
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Self-supervised mesh reconstruction" srcset="
+/publication/geosim/imgs/meshnet_hua733d4b986cd68c9f0c34a5745b2df96_315378_a93e074b9ec465196633c7c4ab4a37d0.webp 400w,
+/publication/geosim/imgs/meshnet_hua733d4b986cd68c9f0c34a5745b2df96_315378_22ef4bfeccc03772d1146b3a21cd9cfd.webp 760w,
+/publication/geosim/imgs/meshnet_hua733d4b986cd68c9f0c34a5745b2df96_315378_1200x1200_fit_q75_h2_lanczos_3.webp 1200w"
+src="https://tmux.top/publication/geosim/imgs/meshnet_hua733d4b986cd68c9f0c34a5745b2df96_315378_a93e074b9ec465196633c7c4ab4a37d0.webp"
+width="760"
+height="259"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;figcaption>
+Self-supervised mesh reconstruction
+&lt;/figcaption>&lt;/figure>
+&lt;p>Using the reconstructed 3D mesh, we can perform novel view warping of the source image to new target poses.&lt;/p>
+&lt;p>We build a large and diverse asset bank for simulation with over 8 000 unique vehicles.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Asset 1"
+src="https://tmux.top/publication/geosim/imgs/1.gif"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Asset 2"
+src="https://tmux.top/publication/geosim/imgs/2.gif"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Asset 3"
+src="https://tmux.top/publication/geosim/imgs/0.gif"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;!-- ![Asset 4](imgs/4.gif) -->
+&lt;h3 id="simulation-pipeline">Simulation Pipeline&lt;/h3>
+&lt;p>GeoSim leverages the asset library to insert actors and simulate new images.&lt;/p>
+&lt;ol>
+&lt;li>
+&lt;p>Step 1: &lt;strong>Scenario Generation&lt;/strong>
+We first automatically generate a plausible placement and trajectory that complies with the existing traffic. An asset with a similar viewpoint is selected for rendering.
+&lt;figure id="figure-automatic-scenario-generation">
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Automatic scenario generation" srcset="
+/publication/geosim/imgs/scengen_hu44638c53dbe5dca9fe7c87469bc378b6_189941_efb7efc1777db2d6aa2fd7ec7b13b7c3.webp 400w,
+/publication/geosim/imgs/scengen_hu44638c53dbe5dca9fe7c87469bc378b6_189941_3dcddaf8c35dc56636ff6e5e03901156.webp 760w,
+/publication/geosim/imgs/scengen_hu44638c53dbe5dca9fe7c87469bc378b6_189941_1200x1200_fit_q75_h2_lanczos_3.webp 1200w"
+src="https://tmux.top/publication/geosim/imgs/scengen_hu44638c53dbe5dca9fe7c87469bc378b6_189941_efb7efc1777db2d6aa2fd7ec7b13b7c3.webp"
+width="760"
+height="302"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;figcaption>
+Automatic scenario generation
+&lt;/figcaption>&lt;/figure>
+&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Step 2: &lt;strong>Occlussion-aware rendering&lt;/strong>
 We render the selected asset at a new target pose.
 We account for occlusion by using dense depth from a pre-trained depth completion network.
-Additionally,  we render a soft-shadow corresponding to the selected 3D asset considering a cloudy HDRI as the environement map..
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  id=&#34;figure-occlussion-aware-rendering&#34;&gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Occlussion-aware rendering&#34; srcset=&#34;
-               /publication/geosim/imgs/occ-render_hu7166820852866800339.webp 400w,
-               /publication/geosim/imgs/occ-render_hu1007558711550261750.webp 760w,
-               /publication/geosim/imgs/occ-render_hu10333425194328495524.webp 1200w&#34;
-               src=&#34;https://tmux.top/publication/geosim/imgs/occ-render_hu7166820852866800339.webp&#34;
-               width=&#34;760&#34;
-               height=&#34;216&#34;
-               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;figcaption&gt;
-      Occlussion-aware rendering
-    &lt;/figcaption&gt;&lt;/figure&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Step 3: &lt;strong&gt;Post composition:&lt;/strong&gt; Finally, we perform post-image composition. We use a synthesis network to handle inconsistent illumination and inpaint the discrepancies at the boundary,  so that the vehicle is composited into the image seamlessly.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  id=&#34;figure-post-image-composition&#34;&gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Post-image composition&#34; srcset=&#34;
-               /publication/geosim/imgs/postcom_hu2806500562790163754.webp 400w,
-               /publication/geosim/imgs/postcom_hu12405713915928727962.webp 760w,
-               /publication/geosim/imgs/postcom_hu17819452429766046953.webp 1200w&#34;
-               src=&#34;https://tmux.top/publication/geosim/imgs/postcom_hu2806500562790163754.webp&#34;
-               width=&#34;760&#34;
-               height=&#34;235&#34;
-               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;figcaption&gt;
-      Post-image composition
-    &lt;/figcaption&gt;&lt;/figure&gt;
-&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h3 id=&#34;qualitative-results&#34;&gt;Qualitative Results&lt;/h3&gt;
-&lt;p&gt;&lt;a href=&#34;https://f005.backblazeb2.com/file/do-space-public/public/geosim/geosim-4K.mp4&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Video results in 4K resolution (4096x2160)&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://f005.backblazeb2.com/file/do-space-public/public/geosim/geosim-4K.mp4&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;4K video&#34; srcset=&#34;
-               /publication/geosim/imgs/4KVideo_hu133652890725648407.webp 400w,
-               /publication/geosim/imgs/4KVideo_hu12813288391205365642.webp 760w,
-               /publication/geosim/imgs/4KVideo_hu17283489823076975975.webp 1200w&#34;
-               src=&#34;https://tmux.top/publication/geosim/imgs/4KVideo_hu133652890725648407.webp&#34;
-               width=&#34;760&#34;
-               height=&#34;343&#34;
-               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;ExampleSmall&#34;
-           src=&#34;https://tmux.top/publication/geosim/imgs/c4-small.gif&#34;
-           loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/p&gt;
-&lt;h3 id=&#34;citation&#34;&gt;Citation&lt;/h3&gt;
-&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;@inproceedings{chen2021geosim,
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt; title={GeoSim: Realistic Video Simulation via Geometry-Aware Composition for Self-Driving},
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt; author={Yun Chen, Frieda Rong, Shivam Duggal, Shenlong Wang, Xinchen Yan, Sivabalan Manivasagam, Shangjie Xue, Ersin Yumer, Raquel Urtasun},
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt; year={2021},
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt; booktitle={CVPR},
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;}
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
-    </item>
-    
-    <item>
-      <title>Learning Lane Graph Representations for Motion Forecasting</title>
-      <link>https://tmux.top/publication/lanegcn/</link>
-      <pubDate>Wed, 02 Sep 2020 00:00:00 +0000</pubDate>
-      <guid>https://tmux.top/publication/lanegcn/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Dsdnet: Deep structured self-driving network</title>
-      <link>https://tmux.top/publication/dsdnet/</link>
-      <pubDate>Tue, 01 Sep 2020 00:00:00 +0000</pubDate>
-      <guid>https://tmux.top/publication/dsdnet/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>PnPNet: End-to-End Perception and Prediction with Tracking in the Loop</title>
-      <link>https://tmux.top/publication/pnpnet/</link>
-      <pubDate>Mon, 01 Jun 2020 00:00:00 +0000</pubDate>
-      <guid>https://tmux.top/publication/pnpnet/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Learning Joint 2D-3D Representations for Depth Completion</title>
-      <link>https://tmux.top/publication/fusenet/</link>
-      <pubDate>Tue, 01 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>https://tmux.top/publication/fusenet/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Multi-task multi-sensor fusion for 3d object detection</title>
-      <link>https://tmux.top/publication/mmf/</link>
-      <pubDate>Sat, 01 Jun 2019 00:00:00 +0000</pubDate>
-      <guid>https://tmux.top/publication/mmf/</guid>
-      <description></description>
-    </item>
-    
-  </channel>
-</rss>
+Additionally, we render a soft-shadow corresponding to the selected 3D asset considering a cloudy HDRI as the environement map..
+&lt;figure id="figure-occlussion-aware-rendering">
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Occlussion-aware rendering" srcset="
+/publication/geosim/imgs/occ-render_hu1402a7164d44a2700c8e9a8bdd06e53a_175614_061f1f01a133c7a8659cd9a01f01bf17.webp 400w,
+/publication/geosim/imgs/occ-render_hu1402a7164d44a2700c8e9a8bdd06e53a_175614_ac17df63088613f3fd4a5b9d10143972.webp 760w,
+/publication/geosim/imgs/occ-render_hu1402a7164d44a2700c8e9a8bdd06e53a_175614_1200x1200_fit_q75_h2_lanczos_3.webp 1200w"
+src="https://tmux.top/publication/geosim/imgs/occ-render_hu1402a7164d44a2700c8e9a8bdd06e53a_175614_061f1f01a133c7a8659cd9a01f01bf17.webp"
+width="760"
+height="216"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;figcaption>
+Occlussion-aware rendering
+&lt;/figcaption>&lt;/figure>
+&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>Step 3: &lt;strong>Post composition:&lt;/strong> Finally, we perform post-image composition. We use a synthesis network to handle inconsistent illumination and inpaint the discrepancies at the boundary, so that the vehicle is composited into the image seamlessly.
+&lt;figure id="figure-post-image-composition">
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Post-image composition" srcset="
+/publication/geosim/imgs/postcom_hu7e0ca6932088dd1dc406509373265a13_150365_df94f7a4b476b10f73f65481cc1e1563.webp 400w,
+/publication/geosim/imgs/postcom_hu7e0ca6932088dd1dc406509373265a13_150365_d8ca991d1a8f88f3a964d0176075f9e5.webp 760w,
+/publication/geosim/imgs/postcom_hu7e0ca6932088dd1dc406509373265a13_150365_1200x1200_fit_q75_h2_lanczos_3.webp 1200w"
+src="https://tmux.top/publication/geosim/imgs/postcom_hu7e0ca6932088dd1dc406509373265a13_150365_df94f7a4b476b10f73f65481cc1e1563.webp"
+width="760"
+height="235"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;figcaption>
+Post-image composition
+&lt;/figcaption>&lt;/figure>
+&lt;/p>
+&lt;/li>
+&lt;/ol>
+&lt;h3 id="qualitative-results">Qualitative Results&lt;/h3>
+&lt;p>&lt;a href="https://f005.backblazeb2.com/file/do-space-public/public/geosim/geosim-4K.mp4" target="_blank" rel="noopener">Video results in 4K resolution (4096x2160)&lt;/a>&lt;/p>
+&lt;p>&lt;a href="https://f005.backblazeb2.com/file/do-space-public/public/geosim/geosim-4K.mp4" target="_blank" rel="noopener">
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="4K video" srcset="
+/publication/geosim/imgs/4KVideo_hudbc3d67638616a6f39424efc26c80dd1_1263320_2bcbc02f060d3d4497c22aa1c9a9f309.webp 400w,
+/publication/geosim/imgs/4KVideo_hudbc3d67638616a6f39424efc26c80dd1_1263320_79e4fd58e78c9bec4185a8a6de499278.webp 760w,
+/publication/geosim/imgs/4KVideo_hudbc3d67638616a6f39424efc26c80dd1_1263320_1200x1200_fit_q75_h2_lanczos_3.webp 1200w"
+src="https://tmux.top/publication/geosim/imgs/4KVideo_hudbc3d67638616a6f39424efc26c80dd1_1263320_2bcbc02f060d3d4497c22aa1c9a9f309.webp"
+width="760"
+height="343"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/a>&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="ExampleSmall"
+src="https://tmux.top/publication/geosim/imgs/c4-small.gif"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;h3 id="citation">Citation&lt;/h3>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-gdscript" data-lang="gdscript">&lt;span class="line">&lt;span class="cl">&lt;span class="err">@&lt;/span>&lt;span class="n">inproceedings&lt;/span>&lt;span class="p">{&lt;/span>&lt;span class="n">chen2021geosim&lt;/span>&lt;span class="p">,&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="n">title&lt;/span>&lt;span class="o">=&lt;/span>&lt;span class="p">{&lt;/span>&lt;span class="n">GeoSim&lt;/span>&lt;span class="p">:&lt;/span> &lt;span class="n">Realistic&lt;/span> &lt;span class="n">Video&lt;/span> &lt;span class="n">Simulation&lt;/span> &lt;span class="n">via&lt;/span> &lt;span class="n">Geometry&lt;/span>&lt;span class="o">-&lt;/span>&lt;span class="n">Aware&lt;/span> &lt;span class="n">Composition&lt;/span> &lt;span class="k">for&lt;/span> &lt;span class="n">Self&lt;/span>&lt;span class="o">-&lt;/span>&lt;span class="n">Driving&lt;/span>&lt;span class="p">},&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="n">author&lt;/span>&lt;span class="o">=&lt;/span>&lt;span class="p">{&lt;/span>&lt;span class="n">Yun&lt;/span> &lt;span class="n">Chen&lt;/span>&lt;span class="p">,&lt;/span> &lt;span class="n">Frieda&lt;/span> &lt;span class="n">Rong&lt;/span>&lt;span class="p">,&lt;/span> &lt;span class="n">Shivam&lt;/span> &lt;span class="n">Duggal&lt;/span>&lt;span class="p">,&lt;/span> &lt;span class="n">Shenlong&lt;/span> &lt;span class="n">Wang&lt;/span>&lt;span class="p">,&lt;/span> &lt;span class="n">Xinchen&lt;/span> &lt;span class="n">Yan&lt;/span>&lt;span class="p">,&lt;/span> &lt;span class="n">Sivabalan&lt;/span> &lt;span class="n">Manivasagam&lt;/span>&lt;span class="p">,&lt;/span> &lt;span class="n">Shangjie&lt;/span> &lt;span class="n">Xue&lt;/span>&lt;span class="p">,&lt;/span> &lt;span class="n">Ersin&lt;/span> &lt;span class="n">Yumer&lt;/span>&lt;span class="p">,&lt;/span> &lt;span class="n">Raquel&lt;/span> &lt;span class="n">Urtasun&lt;/span>&lt;span class="p">},&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="n">year&lt;/span>&lt;span class="o">=&lt;/span>&lt;span class="p">{&lt;/span>&lt;span class="mi">2021&lt;/span>&lt;span class="p">},&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="n">booktitle&lt;/span>&lt;span class="o">=&lt;/span>&lt;span class="p">{&lt;/span>&lt;span class="n">CVPR&lt;/span>&lt;span class="p">},&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="p">}&lt;/span>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>Learning Lane Graph Representations for Motion Forecasting</title><link>https://tmux.top/publication/lanegcn/</link><pubDate>Wed, 02 Sep 2020 00:00:00 +0000</pubDate><guid>https://tmux.top/publication/lanegcn/</guid><description/></item><item><title>DSDNet: Deep structured self-driving network</title><link>https://tmux.top/publication/dsdnet/</link><pubDate>Tue, 01 Sep 2020 00:00:00 +0000</pubDate><guid>https://tmux.top/publication/dsdnet/</guid><description/></item><item><title>PnPNet: End-to-End Perception and Prediction with Tracking in the Loop</title><link>https://tmux.top/publication/pnpnet/</link><pubDate>Mon, 01 Jun 2020 00:00:00 +0000</pubDate><guid>https://tmux.top/publication/pnpnet/</guid><description/></item><item><title>Learning Joint 2D-3D Representations for Depth Completion</title><link>https://tmux.top/publication/fusenet/</link><pubDate>Tue, 01 Oct 2019 00:00:00 +0000</pubDate><guid>https://tmux.top/publication/fusenet/</guid><description/></item><item><title>Multi-task multi-sensor fusion for 3d object detection</title><link>https://tmux.top/publication/mmf/</link><pubDate>Sat, 01 Jun 2019 00:00:00 +0000</pubDate><guid>https://tmux.top/publication/mmf/</guid><description/></item></channel></rss>
